@@ -28,4 +28,9 @@
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%B7%A5%E5%85%B7%E9%A1%B5-PID%E8%B0%83%E8%8A%82.bmp)
 
 # 三、打印
+1. 点击返回，回到主界面，点击SD卡打印，进入SD卡文件列表界面
 
+![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000SD%E5%8D%A1%E7%95%8C%E9%9D%A2.bmp)
+
+* 当主板没有插入SD卡或者SD卡不良时，无法进入此界面
+* 当SD卡中没有打印文件(gcode文件)时，文件列表不显示任何内容
