@@ -79,7 +79,17 @@
 
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/152%E8%B0%83%E5%B9%B3%E9%80%89%E6%8B%A9.bmp)
 
-2.当第一次使用设备时，建议先手动调平，它会先复位找0点，同时清除由自动调平产生的参数，手动调平界面一共有四个调平点，加两个Z轴控制按钮，点击四个手动调平点其中一个，喷头会移动到该点对应的位置，用手调整平台的高度，使平台能接近喷嘴的位置为止
+2.当第一次使用设备时，建议先手动调平，它会先复位找0点，同时清除由自动调平产生的参数，手动调平界面一共有四个调平点，分别对应打印台面的四个角，加两个Z轴控制按钮，控制调平过程中Z轴上下移动，以方便调整平台。点击四个手动调平点其中一个，喷头会移动到该点对应的位置，用手调整平台的高度，使平台能接近喷嘴的位置为止
 * 所谓接近，是指能让喷头出料粘在平台上，不会堵住喷嘴，也不能粘不住，通常大约离喷紫0.5mm~0.8mm左右为佳，视喷嘴直径为准
+* 手动调平Z轴上下移动是为有时候平台卡紧喷头时移动Z轴用的，手动调平不产生任何参数，也不保存任何参数，它只为手动调整平台提供方便。
 
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/154%E6%89%8B%E5%8A%A8%E8%B0%83%E5%B9%B3.bmp)
+
+3.自动调平，当无法保证手动调平是真正的平的时候，可以使用自动调平，它会产生调平参数，这些参数在打印时会根据平台的高度进行补偿，从而使不平的平台，也变得平了。
+* 自动调平时，用户无法干预调平过程，所以，在调平过程中，会弹出下面界面，当调平完成后，会弹出调平参数，使用户知道调整的结果
+
+![正在调平中](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/156%E6%AD%A3%E5%9C%A8%E8%87%AA%E5%8A%A8%E8%B0%83%E5%B9%B3.bmp)
+
+调平结束后。。。。
+
+![结果](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E8%87%AA%E5%8A%A8%E8%B0%83%E5%B9%B3%E7%BB%93%E6%9E%9C.bmp)
