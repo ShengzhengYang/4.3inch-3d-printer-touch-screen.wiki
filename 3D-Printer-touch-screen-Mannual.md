@@ -49,3 +49,10 @@
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E6%89%93%E5%8D%B0%E8%B0%83%E6%95%B4.bmp)
 
 * 我们增加了一些比较有特色的功能，这里有些按钮是开关功能，比如上图中的打完关机功能，当它被开启后，模型被打完后，会关机；后面还有节能模式，当开启这个功能后，会根据设置高度，当打到这个高度后，会停止对热床的加热，以达节能的目的。
+* 本屏支持最多5个喷头，根据机器实际情况，可进行相应的喷头进行调整
+
+# 四、设置
+1.本屏紧紧配合Marlin固件，几乎能修改Marlin支持修改的所有参数，点击主界面上的设置按钮进入设置界面，这里分为电机设置，温度设置，多喷头设置等，如下图：
+
+![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/90%E8%AE%BE%E7%BD%AE.bmp)
+
