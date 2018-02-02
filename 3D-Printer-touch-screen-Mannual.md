@@ -26,3 +26,6 @@
 * 点击自动PID调节图标，机器会进入自动调节PID的状态，这里需要等待一定的时间，当界面上的PID调节动画停止后，并且PID值已经更新了后，表示已经调节结束，点击保存参数，使当前的PID能应用于本机器。
 
 ![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E5%B7%A5%E5%85%B7%E9%A1%B5-PID%E8%B0%83%E8%8A%82.bmp)
+
+# 三、打印
+
