@@ -93,3 +93,11 @@
 调平结束后。。。。
 
 ![结果](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E8%87%AA%E5%8A%A8%E8%B0%83%E5%B9%B3%E7%BB%93%E6%9E%9C.bmp)
+
+# 六、物料
+1.点击主界面上物料按钮，进入物料操作界面
+
+![](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/1000%E7%89%A9%E6%96%99.bmp)
+
+2.预热功能，可以快速度预热热床，喷头，这里提供了两种物料PLA和ABS的预热，当用户的物料不是这两种时，可以到设置-温度设置那里修改预热的温度，点击后，喷头与热床开始加热，如果想要冷却可到工具-冷却那里，使喷头热床不再加热；
+3.自动进/退料功能，需要更换物料时，点击相应的自动进/退料按钮，设备会根据当前温度判断是否立即进/退料，当温度不够时，会自动加温，直到温度达到，则开始自动进/退料，它是连接的进/退料，如果想停下来，点击停止即可，停止后，设备不再加热，冷却下来。
