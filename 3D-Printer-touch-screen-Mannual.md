@@ -1,1 +1,1 @@
-![main](4.3inch-3d-printer-touch-screen/ScreenPicture/72.bmp)
+![main](https://raw.githubusercontent.com/ShengzhengYang/4.3inch-3d-printer-touch-screen/master/ScreenPicture/72.bmp)
