@@ -1,1 +1,1 @@
-![main](file:///d|/DWIN_SET/35.jpg)
+![main](4.3inch-3d-printer-touch-screen/ScreenPicture/72.bmp)
