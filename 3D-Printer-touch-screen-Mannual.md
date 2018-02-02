@@ -1,1 +1,1 @@
-![aaa](file://localhost/D:/DWIN_SET/35.jpg)
+![aaa](file:///d|/DWIN_SET/35.jpg)
